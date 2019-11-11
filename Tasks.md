@@ -8,6 +8,6 @@ POM tasks:
 - Define the deployment of the project. Research is needed due to lack of documentation of the original project. Approximately X hours.
 
 Repository tasks:
-- Define workflow.
-- Setup repository permissions and protect master branch.
-- Setup pull requests settings.
+- Define workflow. Approximately X hours.
+- Setup repository permissions and protect master branch. Approximately X hours.
+- Setup pull requests settings. Approximately X hours.
