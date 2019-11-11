@@ -1,3 +1,6 @@
+# Tasks
+In this wiki's page will be defined the tasks needed in this project.
+
 ## Tasks needed in order to compile the project:
 - Fix a dependency that seems to be needed (javax.inject). Approximately 0.25 hours.
 - There's a class that uses a deprecated API, update it. Approximately 0.5 hours.
