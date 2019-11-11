@@ -10,6 +10,7 @@
 
 ## Repository tasks:
 - Define workflow. Approximately 0.5 hours.
+- Setup local repository. Approximately 0.10 hours.
 - Setup repository permissions and protect master branch. Approximately 0.25 hours.
 - Setup pull requests settings. Approximately 0.25 hours.
 
