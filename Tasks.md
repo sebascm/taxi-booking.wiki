@@ -12,3 +12,7 @@
 - Define workflow. Approximately 0.5 hours.
 - Setup repository permissions and protect master branch. Approximately 0.25 hours.
 - Setup pull requests settings. Approximately 0.25 hours.
+
+## Dockerize:
+- Define docker-compose and run it. Approximately 1 hour.
+- Push the docker image to DockerHub. Approximately 0.25  hours.
