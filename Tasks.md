@@ -12,7 +12,6 @@ In this wiki's page will be defined the tasks needed in this project.
 - Define the deployment of the project. Research is needed due to lack of documentation of the original project. Approximately 2 hours.
 
 ## Repository tasks:
-- Define workflow. Approximately 0.5 hours.
 - Fork the project and setup local repository. Approximately 0.25 hours.
 - Setup repository permissions and protect master branch. Approximately 0.25 hours.
 - Setup pull requests settings. Approximately 0.25 hours.
