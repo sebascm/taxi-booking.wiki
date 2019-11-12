@@ -41,13 +41,13 @@ Run any checks on results of integration tests to ensure quality criteria are me
 ### Deploy
 Its corresponds with the phase 'deploy' of Maven.
 Copies the final package to the remote repository for sharing with other developers and projects.
-- Input:
+- Input: workspace verified
 - Output:
     - Phase works correctly: uploads the compressed packages.
     - Phase gives an error: failure and skips to post stage
 ### Benchmark
 Run performance tests on the project.
-- Input: workspace tested.
+- Input: workspace verified.
 - Output:
     - Phase works correctly: reports with benchmarks
 
@@ -63,3 +63,4 @@ Due to that it goes after test phase and that phase has to work in order to cont
     - Clean the workspace
 
 If one of the stages fails, the pipeline skips all stages.
+'Deploy' stage only runs on master branch.
