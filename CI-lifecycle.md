@@ -16,7 +16,7 @@ Validate that the project is correct and checks the code style (checkstyle and s
 - Input: workspace
 - Output: 
     - Phase works correctly: next phase starts
-    - Phase gives an error: reports with the errors are deployed as artifacts in post stage
+    - Phase gives an error: reports with the errors are stored
 ### Compile
 Its corresponds with the phase 'compile' of Maven.
 Compile the source code of the project
@@ -30,14 +30,14 @@ Test the compiled source code using JUnit.
 - Input: workspace with compiled resources.
 - Output:
     - Phase works correctly: next phase starts
-    - Phase gives an error: reports with the test errors are deployed as artifacts
+    - Phase gives an error: reports with the test errors are stored
 ### Verify
 Its corresponds with the phase 'verify' of Maven.
 Run any checks on results of integration tests to ensure quality criteria are met. Also runs Spotbugs.
 - Input: workspace tested
 - Output:
     - Phase works correctly without bugs: next phase starts
-    - Phase works correctly but with bugs: reports with bugs are deployed as artifacts
+    - Phase works correctly but with bugs: reports with bugs are stored
 ### Deploy
 Its corresponds with the phase 'deploy' of Maven.
 Copies the final package to the remote repository for sharing with other developers and projects.
@@ -55,9 +55,11 @@ Due to that it goes after test phase and that phase has to work in order to cont
 
 ### Post stage
 - Always
-    - Upload the reports
+    - Upload the reports artifact
     - Notify the results
 - Success
-    - Upload the executable package
+    - Upload the executable artifact
 - Cleanup
     - Clean the workspace
+
+If one of the stages fails, the pipeline skips all stages.
