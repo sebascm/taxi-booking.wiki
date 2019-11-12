@@ -1,7 +1,0 @@
-# Fixes
-
-In this page I will track the errors and the fixes needed to solve them
-
-## Compile errors
-
-- Javax.inject dependency needed
