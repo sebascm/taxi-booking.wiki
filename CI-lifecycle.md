@@ -3,6 +3,7 @@
 In this wiki's page will be defined the lifecycle of CI needed in this project.
 
 ## Phases
+- Setup
 - Validate
 - Compile
 - Tests
@@ -10,6 +11,10 @@ In this wiki's page will be defined the lifecycle of CI needed in this project.
 - Deploy
 - Benchmark
 
+### Setup
+Creates the directories to store artifacts
+- Input: None
+- Output: Directories to store artifacts
 ### Validate
 Its corresponds with the phase 'validate' of Maven.
 Validate that the project is correct and checks the code style (checkstyle and sortpom)
