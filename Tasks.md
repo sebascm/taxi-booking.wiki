@@ -18,5 +18,5 @@ In this wiki's page will be defined the tasks needed in this project.
 - Setup pull requests settings. Approximately 0.25 hours.
 
 ## Dockerize:
-- Define docker-compose and run it. Approximately 1 hour.
+- Define docker-compose and run it. Approximately 2 hour.
 - Push the docker image to DockerHub. Approximately 0.25  hours.
