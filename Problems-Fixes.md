@@ -15,4 +15,4 @@ In this page I will track the errors and the fixes needed to solve them
     - All worked
 
 - Update the dependencies and clean unnecessary ones (if it is needed). Research about some dependencies is needed in order to update them.
-    - All plugins were updated to latest stable version but spring had to be updated to latest 1.X instead 2.X because it caused compilation failure.
+    - All plugins were updated to latest stable version but spring had to be updated to latest 1.5.X instead 2.X because it caused compilation failure.
