@@ -13,3 +13,6 @@ In this page I will track the errors and the fixes needed to solve them
 
 - Refactor the 6 POMs. I will use this [Maven Plugin](https://github.com/Ekryd/sortpom) that it helps to sort the POMs. You can specify the order of elements.
     - All worked
+
+- Update the dependencies and clean unnecessary ones (if it is needed). Research about some dependencies is needed in order to update them.
+    - All plugins were updated to latest stable version but spring had to be updated to latest 1.X instead 2.X because it caused compilation failure.
