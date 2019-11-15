@@ -19,7 +19,7 @@ In this page I will track the errors and the fixes needed to solve them
     - Somehow this project fails when you try to use [Maven Enforcer](https://maven.apache.org/enforcer/maven-enforcer-plugin/) to put the minimum version of Maven (the way it has to be)· To solve it, it's necessary to use <prerequisites> tag. [PR](https://github.com/sebascm/taxi-booking/pull/5) related to this.
 
 - Add checkstyle and fix the code style.
-    - Due to the huge inconsistent code style of this project, I had to customized the Google code style to avoid spend more time.
+    - Due to the huge inconsistent code style of this project, I had to customize the Google code style to avoid spend more time.
 
 - Add spotbugs and fix the bugs.
     - I had to use a [filter](https://spotbugs.readthedocs.io/en/stable/filter.html) to exclude all the bugs. I've tried to use the annotation [@SuppressFBWarnings](https://static.javadoc.io/com.github.spotbugs/spotbugs-annotations/3.1.0/edu/umd/cs/findbugs/annotations/SuppressFBWarnings.html) but it didn't work.
