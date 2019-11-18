@@ -29,3 +29,8 @@ In this page I will track the errors and the fixes needed to solve them
 
 - Figure it out how to run the project
     - Finally, I could resolve the problem with Jackson plugin. It was a dependency problem. Thanks you so much to the first [answer](https://stackoverflow.com/questions/47511572/caused-by-java-lang-noclassdeffounderror-com-fasterxml-jackson-databind-module).
+
+## Docker
+- Dockerize the app
+    - I had to dockerize the config module because the main one documentation is missing.
+    - To create the jar, it must be executed with mvn package spring-boot:repackage
