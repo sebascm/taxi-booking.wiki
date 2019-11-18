@@ -24,5 +24,8 @@ In this page I will track the errors and the fixes needed to solve them
 - Add spotbugs and fix the bugs.
     - I had to use a [filter](https://spotbugs.readthedocs.io/en/stable/filter.html) to exclude all the bugs. I've tried to use the annotation [@SuppressFBWarnings](https://static.javadoc.io/com.github.spotbugs/spotbugs-annotations/3.1.0/edu/umd/cs/findbugs/annotations/SuppressFBWarnings.html) but it didn't work.
 
+- Maven phases were not executing all the added plugin goals.
+    - There wasn't a plugins tag, only pluginManagement, which caused not executing any of the plugins (sortpom, checkstyle, spotbugs and even enforcer)
+
 - Figure it out how to run the project
     - Finally, I could resolve the problem with Jackson plugin. It was a dependency problem. Thanks you so much to the first [answer](https://stackoverflow.com/questions/47511572/caused-by-java-lang-noclassdeffounderror-com-fasterxml-jackson-databind-module).
