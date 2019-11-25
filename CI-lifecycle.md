@@ -11,6 +11,9 @@ In this wiki's page will be defined the lifecycle of CI needed in this project.
 - Deploy
 - Benchmark
 
+## Development pipeline
+Executed only on the "enhancement" branches
+
 ### Setup
 Creates the directories to store artifacts
 - Input: None
@@ -36,6 +39,10 @@ Test the compiled source code using JUnit.
 - Output:
     - Phase works correctly: next phase starts
     - Phase gives an error: reports with the test errors are stored
+
+## Pre-production pipeline
+Executed only on the "dev" branch
+
 ### Verify
 Its corresponds with the phase 'verify' of Maven.
 Run any checks on results of integration tests to ensure quality criteria are met. Also runs Spotbugs.
@@ -69,3 +76,6 @@ Due to that it goes after test phase and that phase has to work in order to cont
 
 If one of the stages fails, the pipeline skips all stages.
 'Deploy' stage only runs on master branch.
+
+## Scheduled pipeline
+Every day at 12pm will execute all the stages defined above on the "master" branch
