@@ -9,4 +9,4 @@ foo@bar:~/taxi-booking $ mvn --projects config-service package spring-boot:repac
 foo@bar:~/taxi-booking $ cd docker
 foo@bar:~/taxi-booking/docker $ docker-compose up
 ```
-Due to the lack of documentation, the main module of the project isn't dockerized, only the configuration module.
+Due to lack of documentation, the main module of the project isn't dockerized, only the configuration module.
